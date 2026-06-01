@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "DashboardAPI.Controllers.AttendanceController",
+    "Method": "GetBySchoolAsync",
+    "RelativePath": "Attendance/School",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DashboardAPI.Controllers.AttendanceController",
+    "Method": "GetBySchoolAsync",
+    "RelativePath": "Attendance/School/{academicYearID}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "academicYearID",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

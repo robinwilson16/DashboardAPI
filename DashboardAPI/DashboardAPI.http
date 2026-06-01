@@ -1,0 +1,6 @@
+@DashboardAPI_HostAddress = http://localhost:5032
+
+GET {{DashboardAPI_HostAddress}}/attendance/
+Accept: application/json
+
+###
